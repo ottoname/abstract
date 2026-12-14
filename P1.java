@@ -1,6 +1,6 @@
 // Nachon inthachan
 // 692115012
-// tor.loveistor@gmail.com
+// tor.loveistor@gmail.com i used AI for the expidition of the code because i have no idea how code work. and may be you seen the code are like AI yes it like because i used AI forthe guide.
 
 import java.io.File;
 import java.util.Scanner;
